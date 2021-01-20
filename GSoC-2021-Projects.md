@@ -22,7 +22,7 @@ When solving a PyBaMM model it generates a `Solution` object which can then be e
 Medium
 
 ### Potential mentors
-* 
+* [Ferran Brosa Planella](https://github.com/brosaplanella)
 
 ## Twitter bot to run simulations
 
@@ -52,4 +52,4 @@ The package [impedance.py](https://github.com/ECSHackWeek/impedance.py) is a Pyt
 * Medium
 
 ### Potential mentors
-* 
+* [Ferran Brosa Planella](https://github.com/brosaplanella)
