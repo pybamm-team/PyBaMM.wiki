@@ -19,7 +19,15 @@ When solving a PyBaMM model it generates a `Solution` object which can then be e
 
 ### Difficulty
 
-Medium
+Easy
+
+### Expected outcomes
+* New `ExperimentalData` class fully integrated with the PyBaMM structure
+* Relevant tests and docs for the class 
+
+### Desired skills
+- [x] Python
+- [x] Experience in data processing
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
