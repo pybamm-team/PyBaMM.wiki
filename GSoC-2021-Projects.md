@@ -15,7 +15,7 @@ New contributors should first read the [contributing guidelines](https://github.
 
 ## `ExperimentalData` class
 
-When solving a PyBaMM model it generates a `Solution` object which can then be easily plotted, exported and manipulated. The goal of this project is to create an `ExperimentalData` class that imports real data and behaves like `Solution`, so experimental data can be easily plot and compared with simulations.
+When solving a PyBaMM model it generates a `Solution` object which can then be easily plotted, exported and manipulated. The goal of this project is to create an `ExperimentalData` class that imports real data and behaves like `Solution`, so experimental data can be easily plotted and compared with simulations.
 
 ### Difficulty
 
@@ -31,6 +31,7 @@ Easy
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
+* [Robert Timms](https://github.com/rtimms)
 
 ## Twitter bot to run simulations
 
@@ -40,17 +41,17 @@ Implement a Twitter bot to which users can request PyBaMM simulations. The idea 
 * Medium
 
 ### Potential mentors
-* 
+* [Robert Timms](https://github.com/rtimms)
 
 ## Printing formatted equations
 
-In PyBaMM, models are defined as expression trees. This allows the model to be independent of parameters, spatial methods, meshes... which are plugged in during the model processing. The goal of this project is to implement a function that given an expression tree it renders it in the appropriate format.
+In PyBaMM, models are represented by expression trees. This allows the model to be defined independent of the user's choice of parameters, spatial discretization, numerical methods and so on, which are plugged in during model processing. The goal of this project is to implement a function that renders a given expression tree in a human-readable form (e.g. by using LaTeX to generate a pdf of the model equations).
 
 ### Difficulty
 * Hard
 
 ### Potential mentors
-* 
+* [Robert Timms](https://github.com/rtimms)
 
 ## Integration with `impedance.py`
 
