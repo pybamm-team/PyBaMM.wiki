@@ -16,7 +16,7 @@ Finally, new contributors should read the [contributing guidelines](https://gith
 * [`ExperimentalData` class](#experimentaldata-class)
 * [Twitter bot to run simulations](#twitter-bot-to-run-simulations)
 * [Printing formatted equations](#printing-formatted-equations)
-* [Electrochemical Impedance Spectroscopy (EIS) modeling](#integration-with-impedancepy)
+* [Electrochemical Impedance Spectroscopy (EIS) modeling](#electrochemical-impedance-spectroscopy-eis-modelling)
 
 ## `ExperimentalData` class
 
