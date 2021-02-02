@@ -83,7 +83,7 @@ b) Integrate with existing EIS modeling packages, such as [`impedance.py`](https
 * [Hard/Stretch goal] Integration with existing EIS modeling packages, such as [`impedance.py`](https://github.com/ECSHackWeek/impedance.py) or [`pyEIS`](https://github.com/kbknudsen/PyEIS), to fit experimental data
 
 ### Desired skills
-* This is the hardest of the projects, and requires understanding of university-level mathematical concepts such as the Laplace transform
+* This is the hardest of the projects, and contributors will benefit from understanding of university-level mathematical concepts such as the Laplace transform
 
 ### Difficulty
 * Hard
