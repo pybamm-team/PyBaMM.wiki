@@ -3,9 +3,11 @@
 Improving battery technology is criticial as we transition to a green economy. Battery modeling helps to achieve this by reducing costs and increasing reliability and safety. The PyBaMM package provides an open-source framework for physics-based battery models and simulations, with a growing focus on real-world experiments and battery degradation.
 While most of our development team works day-to-day on creating new models and better ways to solve them, the proposed projects (which do not require domain-specific knowledge) will be fantastic contributions to the general framework.
 
-To find out more about PyBaMM, you can visit our website [pybamm.org](pybamm.org) or read our [preprint](https://ecsarxiv.org/67ckj/)
+To find out more about PyBaMM, you can visit our website [pybamm.org](pybamm.org) or read our [preprint](https://ecsarxiv.org/67ckj/).
 
 ## Getting started
+
+We mostly communicate via Slack, so you should start off by [joining our Slack workspace](https://www.pybamm.org/contact) and heading to the `#gsoc2021-main` channel.
 
 A comprehensive set of [example notebooks](https://github.com/pybamm-team/PyBaMM/tree/develop/examples/notebooks) is available for becoming familiar with PyBaMM.
 Knowledge of battery physics or mathematical modeling is *not* required for any of the projects, but may be beneficial for the "EIS" project.
