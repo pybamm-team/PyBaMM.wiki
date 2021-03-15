@@ -63,7 +63,9 @@ As a stretch goal, the bot will be able to take requests from Twitter users: the
 
 In PyBaMM, models are represented by expression trees. This allows the model to be defined independent of the user's choice of parameters, spatial discretization, numerical methods and so on, which are plugged in during model processing. 
 The goal of this project is to implement a function that renders a given expression tree in a human-readable form (e.g. by using LaTeX to generate a pdf of the model equations).
-This will make it easier for users to see the equations of the model that they are using
+This will make it easier for users to see the equations of the model that they are using.
+
+An existing issue with some ideas for this project can be found [here](https://github.com/pybamm-team/PyBaMM/issues/722).
 
 ### Expected outcomes
 * [Easy-medium] A function to print a LaTeX representation of any PyBaMM expression tree
