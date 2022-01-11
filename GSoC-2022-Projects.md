@@ -18,6 +18,11 @@ Finally, new contributors should read the [contributing guidelines](https://gith
 
 * [`ExperimentalData` class](#experimentaldata-class)
 * [Electrochemical Impedance Spectroscopy (EIS) modeling](#electrochemical-impedance-spectroscopy-eis-modelling)
+* [Documentation](#documentation)
+* [Reformat parameters](#reformat-parameters)
+* [Benchmarks](#benchmarks)
+* [Implement MLIR](#implement-mlir)
+* [Reformat discretisations](#reformat-discretisations)
 
 ## `ExperimentalData` class
 
@@ -28,7 +33,13 @@ In particular, the proposed `ExperimentalData` class should import real data and
 ### Expected outcomes
 * [Easy] New `ExperimentalData` class fully integrated with the PyBaMM structure
 * [Medium] Ability to import data from common sources (e.g. [BatteryArchive](https://www.batteryarchive.org/))
-* [Hard/stretch goal] Tools for automatically fitting the parameters of a model to experimental data 
+* [Hard/stretch goal] Tools for automatically fitting the parameters of a model to experimental data
+
+### Desired skills
+* 
+
+### Difficulty
+* 
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
@@ -68,3 +79,78 @@ Some ideas:
 - Dependency trees
 - Link to examples where various functionality is used (scikit-learn)
 - Show output and runtime of examples (notebooks and scripts) (scikit-learn)
+
+### Expected outcomes
+* 
+
+### Desired skills
+* 
+
+### Difficulty
+* 
+
+### Potential mentors
+* 
+
+## Reformat parameters
+The aim of this project is to reorganise the parameter set structure in PyBaMM and add functionality to read parameter sets directly from [LiionDB](https://www.liiondb.com/).
+
+### Expected outcomes
+* 
+
+### Desired skills
+* 
+
+### Difficulty
+* 
+
+### Potential mentors
+* 
+
+
+## Benchmarks
+PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.github.io/pybamm-bench/). The aim of this project is to improve the benchmark suite, the website displaying the results and the analysis tools. 
+
+### Expected outcomes
+* 
+
+### Desired skills
+* 
+
+### Difficulty
+* 
+
+### Potential mentors
+* [Ferran Brosa Planella](https://github.com/brosaplanella)
+
+
+## Implement MLIR
+Implement the [Multi-Level Intermediate Representation (MLIR)](https://mlir.llvm.org/) for faster compilation.
+
+### Expected outcomes
+* 
+
+### Desired skills
+* 
+
+### Difficulty
+* 
+
+### Potential mentors
+* 
+
+
+## Reformat discretisations
+Currently, the spatial domains are defined to have arbitrary endpoints, and for the battery models it means that the electrode thicknesses are hard-coded in the domain and cannot be defined as an input parameter. The goal of this project is to reformat the discretisations (and models) so all the domains are defined between 0 and 1.
+
+### Expected outcomes
+* 
+
+### Desired skills
+* 
+
+### Difficulty
+* Hard. This project is better suited for a 350h project.
+
+### Potential mentors
+* 
