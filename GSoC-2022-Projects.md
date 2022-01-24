@@ -44,7 +44,7 @@ In particular, the proposed `ExperimentalData` class should import real data and
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
 * [Robert Timms](https://github.com/rtimms)
-* [Tino Sulzer](https://github.com/tinosulzer)
+* [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Electrochemical Impedance Spectroscopy (EIS) modelling
 
@@ -68,7 +68,7 @@ b) Integrate with existing EIS modeling packages, such as [`impedance.py`](https
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
-* [Tino Sulzer](https://github.com/tinosulzer)
+* [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Documentation
 
@@ -90,7 +90,7 @@ Some ideas:
 * 
 
 ### Potential mentors
-* 
+* [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Reformat parameters
 The aim of this project is to reorganise the parameter set structure in PyBaMM and add functionality to read parameter sets directly from [LiionDB](https://www.liiondb.com/).
@@ -105,8 +105,7 @@ The aim of this project is to reorganise the parameter set structure in PyBaMM a
 * 
 
 ### Potential mentors
-* 
-
+* [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Benchmarks
 PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.github.io/pybamm-bench/). The aim of this project is to improve the benchmark suite, the website displaying the results and the analysis tools. 
@@ -122,7 +121,7 @@ PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.gith
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
-
+* [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Implement MLIR
 Implement the [Multi-Level Intermediate Representation (MLIR)](https://mlir.llvm.org/) for faster compilation.
@@ -153,4 +152,4 @@ Currently, the spatial domains are defined to have arbitrary endpoints, and for 
 * Hard. This project is better suited for a 350h project.
 
 ### Potential mentors
-* 
+* [Valentin Sulzer](https://github.com/tinosulzer)
