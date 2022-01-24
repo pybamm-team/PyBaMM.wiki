@@ -68,6 +68,7 @@ b) Integrate with existing EIS modeling packages, such as [`impedance.py`](https
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
+* [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Documentation
@@ -90,6 +91,7 @@ Some ideas:
 * 
 
 ### Potential mentors
+* [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Reformat parameters
@@ -105,6 +107,7 @@ The aim of this project is to reorganise the parameter set structure in PyBaMM a
 * 
 
 ### Potential mentors
+* [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
 
 ## Benchmarks
@@ -152,4 +155,5 @@ Currently, the spatial domains are defined to have arbitrary endpoints, and for 
 * Hard. This project is better suited for a 350h project.
 
 ### Potential mentors
+* [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
