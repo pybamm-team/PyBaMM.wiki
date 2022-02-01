@@ -94,6 +94,7 @@ Some ideas:
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
+* [Saransh Chopra](https://github.com/Saransh-cpp)
 
 ## Reformat parameters
 The aim of this project is to reorganise the parameter set structure in PyBaMM and add functionality to read parameter sets directly from [LiionDB](https://www.liiondb.com/).
@@ -110,6 +111,7 @@ The aim of this project is to reorganise the parameter set structure in PyBaMM a
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
+* [Saransh Chopra](https://github.com/Saransh-cpp)
 
 ## Benchmarks
 PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.github.io/pybamm-bench/). The aim of this project is to improve the benchmark suite, the website displaying the results and the analysis tools. 
@@ -126,6 +128,7 @@ PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.gith
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
 * [Valentin Sulzer](https://github.com/tinosulzer)
+* [Saransh Chopra](https://github.com/Saransh-cpp)
 
 ## Implement MLIR
 Implement the [Multi-Level Intermediate Representation (MLIR)](https://mlir.llvm.org/) for faster compilation.
