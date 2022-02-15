@@ -192,10 +192,11 @@ Implement the [Multi-Level Intermediate Representation (MLIR)](https://mlir.llvm
 Currently, the spatial domains are defined to have arbitrary endpoints, and for the battery models it means that the electrode thicknesses are hard-coded in the domain and cannot be defined as an input parameter. The goal of this project is to reformat the discretisations (and models) so all the domains are defined between 0 and 1.
 
 ### Expected outcomes
-* 
+* A new spatial discretization method with domains defined between 0 and 1, enabling faster optimization of geometric parameters.
 
 ### Desired skills
-* 
+* Some experience with numerical solutions of partial differential equations
+* Git version control, CI, testing
 
 ### Difficulty
 * Hard. This project is better suited for a 350h project.
