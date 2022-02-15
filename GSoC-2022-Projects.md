@@ -107,20 +107,21 @@ d) If time allows the project could extend to include visualization for PyBaMM e
 
 ## Documentation
 
-Improve documentation by borrowing ideas from successful Python packages. Some ideas are:
-- Self hosting (scipy)
-- Better design
-- Dependency trees
-- Link to examples where various functionality is used (scikit-learn)
-- Show output and runtime of examples (notebooks and scripts) (scikit-learn)
+Improve documentation infrastructure by borrowing ideas from successful Python packages. Some ideas are:
+* Self hosting (scipy)
+* Better design
+* Dependency trees
+* Link to examples where various functionality is used (scikit-learn)
+* Show output and runtime of examples (notebooks and scripts) (scikit-learn)
 
 Note that the focus of this project is not on writing documentation but on improving the infrastructure around it.
 
 ### Expected outcomes
-* 
+* Self-hosted documentation taking in the best ideas from other open-source projects
 
 ### Desired skills
-* 
+* Hosting documentation on Sphinx
+* Git version control, CI, testing
 
 ### Difficulty
 * Medium. This project could be suitable for a 175h project, but can also be extended to a 350h project.
@@ -131,16 +132,20 @@ Note that the focus of this project is not on writing documentation but on impro
 * [Saransh Chopra](https://github.com/Saransh-cpp)
 
 ## Reformat parameters
-The aim of this project is to reorganise the parameter set structure in PyBaMM and add functionality to read parameter sets directly from [LiionDB](https://www.liiondb.com/).
+The aim of this project is to reorganize the parameter set structure in PyBaMM and add functionality to read parameter sets directly from [LiionDB](https://www.liiondb.com/). PyBaMM has a few parameter sets from the literature, but these were added piece-meal with no overarching logic. We would like to reorganize this so that there are only a few representative parameter sets, for getting started, but the full parameter library is separate in LiionDB. Users will be encouraged to define their own parameter sets locally from LiionDB, rather than relying on the inbuilt PyBaMM libraries.
 
 ### Expected outcomes
-* 
+* Reduce number of PyBaMM parameter sets to a key few
+* Add functionality to PyBaMM and LiionDB so that PyBaMM can import parameter sets from LiionDB
+* Create workflows for using parameters in PyBaMM models
 
 ### Desired skills
-* 
+* Some knowledge of batteries would be helpful, but not strictly required
+* Basic SQL skills
+* Git version control, CI, testing
 
 ### Difficulty
-* 
+* Hard. This project is better suited for a 350h project.
 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
