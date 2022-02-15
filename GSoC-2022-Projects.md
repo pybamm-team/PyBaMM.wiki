@@ -38,10 +38,12 @@ In particular, the proposed `ExperimentalData` class should import real data and
 * [Hard/stretch goal] Tools for automatically fitting the parameters of a model to experimental data
 
 ### Desired skills
-* 
+* Knowledge of batteries is not required and the PyBaMM team will provide representative examples of different real data formats.
+* Experience in handling large datasets, especially in Python.
+* Git version control, CI, testing
 
 ### Difficulty
-* 
+* Medium. The first two outcomes should be feasible in a 175h project, while the stretch goal would be better suited for a 350h project.
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
@@ -66,7 +68,7 @@ b) Integrate with existing EIS modeling packages, such as [`impedance.py`](https
 * This is the hardest of the projects, and contributors will benefit from understanding of university-level mathematical concepts such as the Laplace transform
 
 ### Difficulty
-* Hard
+* Hard. This project is better suited for a 350h project.
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
@@ -98,20 +100,21 @@ d) If time allows the project could extend to include visualization for PyBaMM e
 * Some knowledge of VTK may be desirable for 3D simulations
 
 ### Difficulty
-* Hard
+* Hard. This project is better suited for a 350h project.
 
 ### Potential mentors
 * [Tom Tranter](https://github.com/TomTranter)
 
 ## Documentation
 
-Improve documentation by borrowing ideas from successful python packages.
-Some ideas:
+Improve documentation by borrowing ideas from successful Python packages. Some ideas are:
 - Self hosting (scipy)
 - Better design
 - Dependency trees
 - Link to examples where various functionality is used (scikit-learn)
 - Show output and runtime of examples (notebooks and scripts) (scikit-learn)
+
+Note that the focus of this project is not on writing documentation but on improving the infrastructure around it.
 
 ### Expected outcomes
 * 
@@ -120,7 +123,7 @@ Some ideas:
 * 
 
 ### Difficulty
-* 
+* Medium. This project could be suitable for a 175h project, but can also be extended to a 350h project.
 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
@@ -148,13 +151,16 @@ The aim of this project is to reorganise the parameter set structure in PyBaMM a
 PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.github.io/pybamm-bench/). The aim of this project is to improve the benchmark suite, the website displaying the results and the analysis tools. 
 
 ### Expected outcomes
-* 
+* [Easy] Improve the [benchmark website](https://pybamm-team.github.io/pybamm-bench/) and populate it with new tests
+* [Hard/stretch goal] Develop tools to analyse the data stored in the [repository](https://github.com/pybamm-team/pybamm-bench/)
 
 ### Desired skills
-* 
+* Knowledge of batteries is not required.
+* Experience on [asv](https://github.com/airspeed-velocity/asv/) is not required but will be useful.
+* Git version control, CI, testing
 
 ### Difficulty
-* 
+* Medium. The first outcome should be feasible in a 175h project, while the stretch goal would be better suited for a 350h project.
 
 ### Potential mentors
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
