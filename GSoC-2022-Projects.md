@@ -172,22 +172,6 @@ PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.gith
 * [Valentin Sulzer](https://github.com/tinosulzer)
 * [Saransh Chopra](https://github.com/Saransh-cpp)
 
-## Implement MLIR
-Implement the [Multi-Level Intermediate Representation (MLIR)](https://mlir.llvm.org/) for faster compilation.
-
-### Expected outcomes
-* 
-
-### Desired skills
-* 
-
-### Difficulty
-* 
-
-### Potential mentors
-* 
-
-
 ## Reformat discretisations
 Currently, the spatial domains are defined to have arbitrary endpoints, and for the battery models it means that the electrode thicknesses are hard-coded in the domain and cannot be defined as an input parameter. The goal of this project is to reformat the discretisations (and models) so all the domains are defined between 0 and 1.
 
