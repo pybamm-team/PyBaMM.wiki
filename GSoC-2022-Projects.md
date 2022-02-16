@@ -23,7 +23,6 @@ Finally, new contributors should read the [contributing guidelines](https://gith
 * [Documentation](#documentation)
 * [Reformat parameters](#reformat-parameters)
 * [Benchmarks](#benchmarks)
-* [Implement MLIR](#implement-mlir)
 * [Reformat discretisations](#reformat-discretisations)
 
 ## `ExperimentalData` class
