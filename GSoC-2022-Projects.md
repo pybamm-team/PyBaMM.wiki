@@ -103,6 +103,7 @@ d) If time allows the project could extend to include visualization for PyBaMM e
 
 ### Potential mentors
 * [Tom Tranter](https://github.com/TomTranter)
+* [Saransh Chopra](https://github.com/Saransh-cpp)
 
 ## Documentation
 
