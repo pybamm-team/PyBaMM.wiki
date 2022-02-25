@@ -130,6 +130,7 @@ Note that the focus of this project is not on writing documentation but on impro
 * [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
 * [Saransh Chopra](https://github.com/Saransh-cpp)
+* [Priyanshu Agarwal](https://github.com/priyanshuone6)
 
 ## Reformat parameters
 The aim of this project is to reorganize the parameter set structure in PyBaMM and add functionality to read parameter sets directly from [LiionDB](https://www.liiondb.com/). PyBaMM has a few parameter sets from the literature, but these were added piece-meal with no overarching logic. We would like to reorganize this so that there are only a few representative parameter sets, for getting started, but the full parameter library is separate in LiionDB. Users will be encouraged to define their own parameter sets locally from LiionDB, rather than relying on the inbuilt PyBaMM libraries.
@@ -171,6 +172,7 @@ PyBaMM currently has a very basic [benchmark framework](https://pybamm-team.gith
 * [Ferran Brosa Planella](https://github.com/brosaplanella)
 * [Valentin Sulzer](https://github.com/tinosulzer)
 * [Saransh Chopra](https://github.com/Saransh-cpp)
+* [Priyanshu Agarwal](https://github.com/priyanshuone6)
 
 ## Reformat discretisations
 Currently, the spatial domains are defined to have arbitrary endpoints, and for the battery models it means that the electrode thicknesses are hard-coded in the domain and cannot be defined as an input parameter. The goal of this project is to reformat the discretisations (and models) so all the domains are defined between 0 and 1.
