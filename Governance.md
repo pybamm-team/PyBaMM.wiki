@@ -23,6 +23,7 @@ handled on a case-by-case basis.
 - Martin Robinson (University of Oxford)
 - Ferran Brosa-Planella (University of Warwick)
 - Tom Tranter (National Physical Laboratory)
+- Jon Chapman (University of Oxford)
 
 ## Advisory Committee
 
