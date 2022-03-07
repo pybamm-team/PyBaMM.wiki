@@ -19,7 +19,7 @@ handled on a case-by-case basis.
 ## Current Steering Council
 
 - [Valentin Sulzer (Carnegie Mellon University)](https://sites.google.com/view/valentinsulzer)
-- Robert Timms (University of Oxford)
+- [Robert Timms (University of Oxford)](https://www.robertwtimms.com/)
 - Martin Robinson (University of Oxford)
 - Ferran Brosa-Planella (University of Warwick)
 - Tom Tranter (National Physical Laboratory)
