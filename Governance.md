@@ -21,7 +21,7 @@ handled on a case-by-case basis.
 - [Valentin Sulzer (Carnegie Mellon University)](https://sites.google.com/view/valentinsulzer)
 - [Robert Timms (University of Oxford)](https://www.robertwtimms.com/)
 - Martin Robinson (University of Oxford)
-- Ferran Brosa-Planella (University of Warwick)
+- [Ferran Brosa Planella (University of Warwick)](https://www.brosaplanella.com)
 - Tom Tranter (National Physical Laboratory)
 - Jon Chapman (University of Oxford)
 
