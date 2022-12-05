@@ -18,12 +18,11 @@ handled on a case-by-case basis.
 
 ## Current Steering Council
 
-- [Valentin Sulzer (Carnegie Mellon University)](https://sites.google.com/view/valentinsulzer)
-- [Robert Timms (University of Oxford)](https://www.robertwtimms.com/)
-- Martin Robinson (University of Oxford)
-- [Ferran Brosa Planella (University of Warwick)](https://www.brosaplanella.com)
-- Tom Tranter (National Physical Laboratory)
-- Jon Chapman (University of Oxford)
+- [Ferran Brosa Planella](https://www.brosaplanella.xyz)
+- Saransh Chopra
+- Scott Marquis
+- [Gregory Offer](https://www.imperial.ac.uk/people/gregory.offer)
+- [Valentin Sulzer](https://sites.google.com/view/valentinsulzer)
 
 ## Advisory Committee
 
@@ -117,13 +116,8 @@ members.
 
 ## Advisory Committee
 
-The Project has an Advisory Committee that works to ensure the long-term
-well-being of the Project. The Committee advises the Steering Council and
-may be called upon to break deadlocks or serious disagreements in the
-Council. The Community can ask the Committee to review actions taken by
-the Council, and the Committee will meet annually to review Project
-activities. Committee decisions are taken in consensus. Members of the
-Advisory Committee are appointed by the Steering Council.
+The Project will consider setting up an Advisory Committee that works to ensure the long-term
+well-being of the Project. The role of the Committee will be to advise the Steering Council.
 
 ## Conflict of interest
 
