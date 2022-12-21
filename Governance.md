@@ -19,7 +19,7 @@ handled on a case-by-case basis.
 ## Current Steering Council
 
 - [Ferran Brosa Planella](https://www.brosaplanella.xyz)
-- Saransh Chopra
+- [Saransh Chopra](https://saransh-cpp.github.io)
 - Scott Marquis
 - [Gregory Offer](https://www.imperial.ac.uk/people/gregory.offer)
 - [Valentin Sulzer](https://sites.google.com/view/valentinsulzer)
