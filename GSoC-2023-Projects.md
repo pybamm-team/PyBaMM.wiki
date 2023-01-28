@@ -9,7 +9,7 @@ To find out more about PyBaMM, you can visit our website [pybamm.org](pybamm.org
 We mostly communicate via Slack, so you should start off by [joining our Slack workspace](https://www.pybamm.org/contact) and heading to the `#gsoc-main` channel.
 
 A comprehensive set of [example notebooks](https://github.com/pybamm-team/PyBaMM/tree/develop/examples/notebooks) is available for becoming familiar with PyBaMM.
-Knowledge of battery physics or mathematical modeling is *not* required for any of the projects, but may be beneficial for the "EIS" project.
+Knowledge of battery physics or mathematical modeling is *not* required for any of the projects, but may be beneficial for some.
 
 All coding will be done in Python, so contributors should have some proficiency in Python, or another object-oriented programming language.
 Each project will follow test-driven development, and also involve writing clear documentation (via Sphinx) and examples (mainly in the form of jupyter notebooks) alongside the code. New contributors should make themselves familiar with this workflow.
