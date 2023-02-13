@@ -96,7 +96,7 @@ PyBamm currently has multiple required and optional dependencies, but the instal
 Stretch goals:
 
 * Providing Docker support for running the example notebooks.
-* Options to install PyBaMM with different optional dependencies (majorly solvers) using Docker.
+* Docker images to install PyBaMM with specific optional dependencies chosen by a developer.
 * Uploading separate Docker images (each mapping to different optional dependencies) to DockerHub with CI support (synced with PyBaMM's releases).
 
 ### Desired skills
