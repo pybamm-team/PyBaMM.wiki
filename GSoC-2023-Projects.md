@@ -88,10 +88,12 @@ While PyBaMM goes deep into advanced models of batteries, much can be done with 
 PyBaMM currently has multiple required and optional dependencies, but the installation process for some of them is not straightforward. PyBaMM depends on `tox` to unify the installation process at the moment, but Dockerizing the process (without removing the `tox` dependency) will make it uniform for every platform and developer. The goal of this project would be to make PyBaMM's developer installation, with optional as well as default dependencies, a breeze. Ideally, in the end, developers will be able to install PyBaMM (with specific dependencies chosen by them) using a single command.
 
 ### Expected outcomes
-* A new installation process using Docker. Related issue - [#1926](https://github.com/pybamm-team/PyBaMM/issues/1926)
-* A better installation guide (for all installation processes, platforms, and popular package managers). Related issue - [#2346](https://github.com/pybamm-team/PyBaMM/issues/2346)
+* A new installation process using Docker. Related issue - [#1926](https://github.com/pybamm-team/PyBaMM/issues/1926).
+* A better installation guide (for all installation processes, platforms, and popular package managers).
 * CI for testing different installation processes of PyBaMM.
 * DockerHub support and CI (synced with PyBaMM's releases) for uploading container images to the same.
+
+Other possible issues/PRs that can be tackled - [#2457](https://github.com/pybamm-team/PyBaMM/issues/2457), [#2346](https://github.com/pybamm-team/PyBaMM/issues/2346), [#2537](https://github.com/pybamm-team/PyBaMM/pull/2537).
 
 Stretch goals:
 
