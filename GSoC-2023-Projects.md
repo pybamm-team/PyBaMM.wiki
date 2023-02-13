@@ -19,6 +19,7 @@ Finally, new contributors should read the [contributing guidelines](https://gith
 
 * [Documentation](#documentation)
 * [Techno-economic analysis](#techno-economic-analysis)
+* [Dockerizing and simplifying PyBaMM's installation](dockerizing-and-simplifying-pybamms-installation)
 
 ## Documentation
 
@@ -81,3 +82,31 @@ While PyBaMM goes deep into advanced models of batteries, much can be done with 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
+
+## Dockerizing and simplifying PyBaMM's installation
+
+PyBamm currently has multiple required and optional dependencies, but the installation process for some of them is not straightforward. PyBaMM depends on `tox` to unify the installation process at the moment, but Dockerizing the process (without removing the `tox` dependency) will make it uniform for every platform and developer. The goal of this project would be to make PyBaMM's developer installation, with optional as well as default dependencies, a breeze. Ideally, in the end, developers will be able to install PyBaMM (with specific dependencies chosen by them) using a single command.
+
+### Expected outcomes
+* A new installation process using Docker. Related issue - [#1926](https://github.com/pybamm-team/PyBaMM/issues/1926)
+* A better installation guide (for all installation processes, platforms, and popular package managers). Related issue - [#2346](https://github.com/pybamm-team/PyBaMM/issues/2346)
+* CI for testing different installation processes of PyBaMM.
+* DockerHub support and CI for uploading container images to the same.
+
+Stretch goals:
+
+* Providing Docker support for running the example notebooks.
+* Options to install PyBaMM with different optional dependencies (majorly solvers) using Docker.
+* Uploading separate Docker images (each mapping to different optional dependencies) to DockerHub with CI support (synced with PyBaMM's releases).
+
+### Desired skills
+
+* Basic knowledge of DevOps tools and platforms - Docker, DockerHub, CI (GitHub Actions), Shell Scripting, etc.
+* Some knowledge/experience in packaging and building Python libraries.
+* Git version control.
+
+### Difficulty
+* Medium. This project could be suitable for a 175h project, but can also be extended to a 350h project.
+
+### Potential mentors
+* [Saransh Chopra](https://github.com/Saransh-cpp)
