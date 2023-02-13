@@ -19,7 +19,7 @@ Finally, new contributors should read the [contributing guidelines](https://gith
 
 * [Documentation](#documentation)
 * [Techno-economic analysis](#techno-economic-analysis)
-* [Dockerizing and simplifying PyBaMM's installation](dockerizing-and-simplifying-pybamms-installation)
+* [Dockerizing and simplifying PyBaMM's installation](#dockerizing-and-simplifying-pybamms-installation)
 
 ## Documentation
 
