@@ -65,7 +65,7 @@ Note that the focus of this project is not on writing documentation but on impro
 * Git version control, CI, testing
 
 ### Difficulty
-* Medium. This project could be suitable for a 175h project, but can also be extended to a 350h project.
+* Medium. This project is suitable for a 350h project.
 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
@@ -87,7 +87,7 @@ While PyBaMM goes deep into advanced models of batteries, much can be done with 
 * Git version control, CI, testing
 
 ### Difficulty
-* Medium. This project could be suitable for a 175h project, but can also be extended to a 350h project.
+* Medium. This project is suitable for a 175project.
 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
@@ -118,7 +118,7 @@ Stretch goals:
 * Git version control.
 
 ### Difficulty
-* Medium. This project could be suitable for a 175h project, but can also be extended to a 350h project.
+* Medium. This project is suitable for a 350h project.
 
 ### Potential mentors
 * [Saransh Chopra](https://github.com/Saransh-cpp)
