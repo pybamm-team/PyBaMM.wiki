@@ -44,7 +44,7 @@ The goal of this project is to consolidate all of the information together under
 * Create a new website using Hugo's scientific python theme (see [#2639](https://github.com/pybamm-team/PyBaMM/issues/2639)). This should contain the same content as the current version of pybamm.org (the pybamm.org URL will be reassigned to this page)
 * Link docs.pybamm.org to our readthedocs API docs and user guide (it might make sense to move the user guide out)
 * Move information from this wiki page to the website
-* Use nbconvert (or other) to run and display static versions of the jupyter notebooks on the website
+* Use nbconvert (or other) to run and display static versions of the jupyter notebooks on the website; also use [nbstripout](https://github.com/kynan/nbstripout) to clear the output of notebooks in version control
 
 As a stretch goal, the student will be expected to survey other popular python packages for ideas on how to improve our documentation infrastructure. Some ideas are:
 * Using sphinxcontrib-bibtex to print references from bibtex instead of hardcoding them in docstrings as we currently do
