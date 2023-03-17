@@ -92,7 +92,7 @@ While PyBaMM goes deep into advanced models of batteries, much can be done with 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
 * [Valentin Sulzer](https://github.com/tinosulzer)
-* [Jacqueline Edge] (https://www.linkedin.com/in/jacqueline-edge-1754111/?originalSubdomain=uk)
+* [Jacqueline Edge](https://www.linkedin.com/in/jacqueline-edge-1754111/?originalSubdomain=uk)
 
 ## Dockerizing and simplifying PyBaMM's installation
 
