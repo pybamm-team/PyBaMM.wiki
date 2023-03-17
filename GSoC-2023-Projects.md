@@ -87,7 +87,7 @@ While PyBaMM goes deep into advanced models of batteries, much can be done with 
 * Git version control, CI, testing
 
 ### Difficulty
-* Medium. This project is suitable for a 175project.
+* Medium. This project is suitable for a 175h project.
 
 ### Potential mentors
 * [Robert Timms](https://github.com/rtimms)
